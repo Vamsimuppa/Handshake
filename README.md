@@ -1,33 +1,64 @@
-# Handshake
+# Vamsi Krishna Muppa — Portfolio
 
-This is a [Next.js](https://nextjs.org) project bootstrapped with [v0](https://v0.app).
+A one-page portfolio where I show how I find business problems and build simple tools to solve them.
 
-## Built with v0
+**Live site:** [URL]
 
-This repository is linked to a [v0](https://v0.app) project. You can continue developing by visiting the link below -- start new chats to make changes, and v0 will push commits directly to this repo. Every merge to `main` will automatically deploy.
+---
 
-[Continue working on v0 →](https://v0.app/chat/projects/prj_plVOMPLSrLLiDMCQJ2CNlXekaWnp)
+## What's on the site
 
-## Getting Started
+- **Hero** — Who I am and what I do, plus quick links to my projects and contact info.
+- **About** — A short bio and my core skills: Business Strategy, Data Analysis, Product Prototyping, Pitching, ChatGPT, Gamma, v0, and GitHub.
+- **Projects** — Three case studies, each covering the problem, what I built, and the tools I used:
+  - **QuickQuote Prototype** — A mobile quote tool that helps small service businesses stop losing customers to slow price replies.
+  - **QuickQuote Pitch Deck** — A 10-slide pitch with a business model and revenue projection.
+  - **Data Dashboard** — An AI dashboard that analyzes how business ideas get implemented.
+- **Contact** — My email, LinkedIn, and a downloadable resume.
 
-First, run the development server:
+## Built with
+
+| Tool | Purpose |
+| --- | --- |
+| [v0](https://v0.app) | AI-assisted design and code generation |
+| [Next.js 16](https://nextjs.org) | React framework (App Router) |
+| [Tailwind CSS 4](https://tailwindcss.com) | Styling |
+| [TypeScript](https://www.typescriptlang.org) | Type-safe code |
+| [GitHub](https://github.com/Vamsimuppa/Handshake) | Version control and source hosting |
+| [Vercel](https://vercel.com) | Hosting and deployment |
+
+## Run it locally
+
+You'll need [Node.js](https://nodejs.org) 20+ and [pnpm](https://pnpm.io).
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+# 1. Clone the repository
+git clone https://github.com/Vamsimuppa/Handshake.git
+cd Handshake
+
+# 2. Install dependencies
+pnpm install
+
+# 3. Start the development server
 pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+To create a production build, run `pnpm build`, then `pnpm start`.
 
-## Learn More
+## Editing the content
 
-To learn more, take a look at the following resources:
+All site text, including the bio, skills, project details, and links, is in one file:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-- [v0 Documentation](https://v0.app/docs) - learn about v0 and how to use it.
+```
+lib/content.ts
+```
+
+Update that file, and the changes show up across the whole site. You don't need to touch any components.
+
+## About me
+
+I'm **Vamsi Krishna Muppa**, a doctoral student at Belhaven University interested in business, product, and data roles. I like finding real problems that small businesses face and turning them into simple, working tools.
+
+**Get in touch:** [muppavamsi99@gmail.com](mailto:muppavamsi99@gmail.com)
